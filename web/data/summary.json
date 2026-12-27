@@ -1,0 +1,110 @@
+{
+  "dataset": {
+    "rows": 891,
+    "columns": 15,
+    "survived_count": 342,
+    "died_count": 549,
+    "survival_rate": 0.3838,
+    "age_missing": 177,
+    "deck_missing": 688,
+    "embarked_missing": 2,
+    "test_set_size": 179
+  },
+  "survival_by_sex": [
+    {
+      "label": "Female",
+      "count": 314,
+      "survival_rate": 0.742
+    },
+    {
+      "label": "Male",
+      "count": 577,
+      "survival_rate": 0.1889
+    }
+  ],
+  "survival_by_class": [
+    {
+      "label": "Class 1",
+      "pclass": 1,
+      "count": 216,
+      "survival_rate": 0.6296
+    },
+    {
+      "label": "Class 2",
+      "pclass": 2,
+      "count": 184,
+      "survival_rate": 0.4728
+    },
+    {
+      "label": "Class 3",
+      "pclass": 3,
+      "count": 491,
+      "survival_rate": 0.2424
+    }
+  ],
+  "survival_by_embarked": [
+    {
+      "code": "C",
+      "label": "Cherbourg",
+      "count": 168,
+      "survival_rate": 0.5536
+    },
+    {
+      "code": "Q",
+      "label": "Queenstown",
+      "count": 77,
+      "survival_rate": 0.3896
+    },
+    {
+      "code": "S",
+      "label": "Southampton",
+      "count": 644,
+      "survival_rate": 0.337
+    }
+  ],
+  "classification_models": [
+    {
+      "model": "XGBoost",
+      "cv_roc_auc": 0.8879,
+      "test_roc_auc": 0.8014,
+      "test_accuracy": 0.7877,
+      "test_f1": 0.7077,
+      "selected": true
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.8814,
+      "test_roc_auc": 0.8361,
+      "test_accuracy": 0.8156,
+      "test_f1": 0.7402,
+      "selected": false
+    },
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.8558,
+      "test_roc_auc": 0.8609,
+      "test_accuracy": 0.8212,
+      "test_f1": 0.75,
+      "selected": false
+    }
+  ],
+  "regression_models": [
+    {
+      "model": "Linear Regression",
+      "mae": 10.818,
+      "r2": 0.6112
+    },
+    {
+      "model": "Random Forest",
+      "mae": 12.106,
+      "r2": 0.4929
+    }
+  ],
+  "confusion_matrix_test": {
+    "model": "XGBoost",
+    "true_negatives_died": 95,
+    "false_positives": 15,
+    "false_negatives": 23,
+    "true_positives_survived": 46
+  }
+}
