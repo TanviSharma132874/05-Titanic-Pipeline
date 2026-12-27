@@ -1,6 +1,6 @@
 # Titanic Survival Classification and Fare Regression Pipeline
 
-**Live demo:** <!-- LIVE_DEMO -->Not deployed yet<!-- /LIVE_DEMO -->
+**Live demo:** <!-- LIVE_DEMO -->https://05-titanic-pipeline-unqr-eight.vercel.app<!-- /LIVE_DEMO -->
 
 ## Problem
 Predict whether a passenger on the Titanic survived (`survived`: 0 = did not survive, 1 = survived) using ticket and passenger details. A smaller second task predicts ticket `fare` to demonstrate regression residual plots.
